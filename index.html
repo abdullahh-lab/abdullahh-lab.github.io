@@ -81,7 +81,7 @@ h1.live span{color:transparent}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:18px}.acts a:not(.btn){font-weight:600}
 .stage{position:relative}.say p span{display:block}
 @media(min-width:1000px){.say.wrap{--cw:min(100vw - 2*var(--g),1240px);position:absolute;z-index:3;pointer-events:none;bottom:39px;left:calc(50% - var(--cw)/2 + 2.19*var(--fs) + 46px);width:auto;right:calc(50% - var(--cw)/2);margin:0}.say a{pointer-events:auto}.say p{font-size:clamp(23px,2.5vw,36px)}}
-@media(min-width:1000px) and (max-width:1130px){.acts a:not(.btn){display:none}}
+@media(min-width:1000px) and (max-width:1130px){.acts .li{display:none}}
 @media(max-width:999px){.hero{--fs:calc((100vw - 2*var(--g))/3.165)}h1 span+span{font-size:min(1.44em,calc((100vw - 2*var(--g))/2.17));margin-top:.16em}.name{padding-top:14px}.say{padding-top:22px}.strip{padding-top:26px}}
 .strip{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.15fr) auto;gap:18px 44px;align-items:start;padding-top:18px}
 .strip>p{max-width:34ch}.strip>p b{font-weight:700}
@@ -99,7 +99,7 @@ h1.live span{color:transparent}
     <canvas class="feo" id="feo" tabindex="0" role="application" aria-label="The name as a bendable finite-element model. Left and right arrow keys load a letter, up and down choose the letter, Escape lets go."></canvas>
   </div>
   <div class="floor"></div>
-  <div class="say wrap"><p><span>Mechanical engineer in Hannover.</span> <span>I simulate machines, then build them.</span></p><div class="acts"><a class="btn" href="mailto:mech.abdullahh@gmail.com">Email me</a><a href="#machines">See the machines</a></div></div></div>
+  <div class="say wrap"><p><span>Mechanical engineer in Hannover.</span> <span>I simulate machines, then build them.</span></p><div class="acts"><a class="btn" href="mailto:mech.abdullahh@gmail.com">Email me</a><a href="Abdullah-Ahmed-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a><a class="li" href="https://www.linkedin.com/in/abdullah-ahmed-b84a75239/" target="_blank" rel="me noopener">LinkedIn</a></div></div></div>
   <div class="strip wrap">
     <p><b>Pull a letter.</b> Your browser solves this name as a finite-element model with about 3,300 nodes. Blue parts on this page move. The other colours show load.</p>
     <div><div class="scale" id="scale"></div></div>
@@ -123,7 +123,7 @@ h1.live span{color:transparent}
 <section class="about wrap" id="about">
   <img src="img/portrait.webp" width="640" height="702" alt="Portrait of Abdullah Ahmed">
   <div><p class="lead">I'm an M.Sc. student in AI-driven mechatronics and robotics at Leibniz University Hannover, and a student research assistant at its Institute of Production Engineering and Machine Tools (IFW).</p><p style="margin-top:14px">I design in SolidWorks and check the design with FEA and particle simulation. Then I make it: 3D printing, CNC machining, sheet metal, and the motors, sensors and controllers inside.</p></div>
-  <dl class="facts"><div><dt>Available for</dt><dd>M.Sc. and research work in Hannover</dd></div><div><dt>Email</dt><dd><a href="mailto:mech.abdullahh@gmail.com">mech.abdullahh@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+4917656176658">+49 176 5617 6658</a></dd></div></dl>
+  <dl class="facts"><div><dt>Available for</dt><dd>M.Sc. and research work in Hannover</dd></div><div><dt>Email</dt><dd><a href="mailto:mech.abdullahh@gmail.com">mech.abdullahh@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+4917656176658">+49 176 5617 6658</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/abdullah-ahmed-b84a75239/" target="_blank" rel="me noopener">linkedin.com/in/<wbr>abdullah-ahmed-b84a75239</a></dd></div></dl>
 </section>
 
 <nav class="line wrap" aria-label="The eight projects">
@@ -242,7 +242,7 @@ h1.live span{color:transparent}
 @media(max-width:999px){.cities,.pub{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec" id="experience">
-  <div class="wrap"><h2>Where I've worked and studied</h2></div>
+  <div class="wrap"><h2>Where I've worked and studied</h2><p>The one-page version is my <a href="Abdullah-Ahmed-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>.</p></div>
   <div class="wrap cities">
     <div><h3>Hannover <span>since 2026</span></h3>
       <div class="job"><h4>Student research assistant, IFW</h4><p class="meta">Institute of Production Engineering and Machine Tools, Leibniz University Hannover. 2026 to present.</p><p>Setting up a 3D turning simulation in ANSYS Workbench to study tool coatings: contact mechanics, material model, kinematics, cutting forces and thermal loads.</p></div>
@@ -281,7 +281,7 @@ h1{--fs:88px;font-size:88px}h1 span{display:inline-block!important;font-size:88p
 .about{grid-template-columns:112px minmax(0,1.5fr) minmax(0,1fr)!important;gap:20px;margin-top:16px;align-items:start}.about img{width:112px!important}.about .lead{font-size:11pt}.facts{grid-column:auto!important;grid-template-columns:1fr!important;gap:5px}.facts dt{font-size:8.5pt}
 .sec{margin-top:22px}.ex{margin-top:16px;break-inside:avoid}.top{display:block}.say2{display:block;padding:0}.say2 .meta{margin-top:2px;font-size:9pt}.say2 .sum{font-size:10.5pt;margin-top:5px;max-width:none}.say2 .sum+p{margin-top:4px;max-width:none}.spec{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px;margin-top:6px;font-size:9pt}.spec div{padding:2px 0;border:0!important}
 .split{height:190px;width:62%;margin-top:8px}.split figcaption{font-size:8.5pt;padding:3px 6px}
-.under{grid-template-columns:236px minmax(0,1fr)!important;gap:18px!important;margin-top:9px}.pics:not(.row){grid-template-columns:1fr 1fr!important;gap:7px}.under.full{grid-template-columns:minmax(0,1fr)!important}.pics img{aspect-ratio:.95}.pics.row{grid-template-columns:1.5fr .95fr 1.475fr!important;width:80%}.pics span{display:none}.notes,.notes.three{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;font-size:9.2pt;line-height:1.4}.notes.three{grid-template-columns:repeat(3,minmax(0,1fr))!important}.notes li+li{margin-top:3px}.notes .gap{margin-top:8px}
+.under{grid-template-columns:236px minmax(0,1fr)!important;gap:18px!important;margin-top:9px}.pics:not(.row){grid-template-columns:1fr 1fr!important;gap:7px}.under.full{grid-template-columns:minmax(0,1fr)!important}.pics img{aspect-ratio:.95}.pics.row{grid-template-columns:1.5fr .95fr 1.475fr!important;width:60%}.pics span{display:none}.notes,.notes.three{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;font-size:9.2pt;line-height:1.4}.notes.three{grid-template-columns:repeat(3,minmax(0,1fr))!important}.notes li+li{margin-top:3px}.notes .gap{margin-top:8px}
 .studies{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}.studies article{display:block!important;margin:0!important}.txt{padding:0!important;font-size:9.2pt;line-height:1.4}.txt h3{margin:0}.txt .meta,.txt .nda{font-size:8.8pt}.txt p+p{margin-top:5px}
 .cities{grid-template-columns:1.2fr 1fr 1fr!important;gap:18px;margin-top:10px}.cities>div{padding-top:6px}.cities h3 span{font-size:9pt}.job{margin-top:9px;break-inside:avoid}.job .meta{font-size:8.8pt;margin:1px 0 2px}.job p:last-child{font-size:9.2pt;line-height:1.4}.pub{margin-top:16px;display:block;break-inside:avoid}.pub p{margin-top:4px}
 .skills{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important;gap:26px;margin-top:4px;break-inside:avoid}.mx{font-size:8.8pt}.mx thead th{height:88px;font-size:8.6pt}.mx tbody tr:not(.g),.mx tbody td a{height:19px}.mx tbody td a::before{width:10px;height:10px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.mx .g th{font-size:9.6pt;padding:7px 0 3px}.more dl div{padding:3px 0}.more dd{font-size:9pt}.more .lh{margin-top:12px}.lang li{padding:2px 0}.lang .bar i{height:7px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -290,7 +290,7 @@ h1{--fs:88px;font-size:88px}h1 span{display:inline-block!important;font-size:88p
 <section class="end" id="contact"><div class="wrap">
   <h2>Get in touch</h2>
   <a class="mail" href="mailto:mech.abdullahh@gmail.com">mech.abdullahh@gmail.com</a>
-  <div class="row"><button class="btn" id="copy">Copy email address</button><a href="tel:+4917656176658">+49 176 5617 6658</a><span>Hannover, Germany</span><button class="btn" id="print" hidden>Print or save as PDF</button></div>
+  <div class="row"><button class="btn" id="copy">Copy email address</button><a href="tel:+4917656176658">+49 176 5617 6658</a><a href="https://www.linkedin.com/in/abdullah-ahmed-b84a75239/" target="_blank" rel="me noopener">LinkedIn</a><a href="Abdullah-Ahmed-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a><span>Hannover, Germany</span><button class="btn" id="print" hidden>Print or save this page</button></div>
   <footer><p>© 2026 Abdullah Ahmed</p><p>The working models on this page are simplified illustrations. Research, client and published results come from ANSYS, Rocky DEM, DEFORM and Forge NxT.</p></footer>
 </div></section>
 </main>
